@@ -1,5 +1,5 @@
 <img
-src="./assets/banner.png"
+src="./assets/banner.gif"
 alt="Coding banner"
 width="100%"
 />
@@ -15,16 +15,14 @@ width="100%"
 
 I'm **Quoc Duy**, a **Full-Stack Developer** and final-year Software Engineering student at **Da Nang University of Science and Technology (DUT)**. I enjoy building clean, efficient applications and exploring better ways to design scalable software.
 
-
 ## 🚀 About Me
 
-* 🎓 Final-year Software Engineering student at **[Da Nang University of Science and Technology ](https://dut.udn.vn/)**
-* 💻 Interested in **Full-Stack Web & Mobile Development**
-* 🎯 Focusing on **System Design, Performance Optimization, SEO & Clean Code**
-* 🌐 Portfolio Website: **[duyaivy.id.vn](https://www.duyaivy.id.vn/)**
-* 💼 LinkedIn: **[Quốc Duy](https://linkedin.com/in/qu%E1%BB%91c-duy-78444b346)**
-* 📫 Email: **[quocduy0322@gmail.com](mailto:quocduy0322@gmail.com)**
-
+- 🎓 Final-year Software Engineering student at **[Da Nang University of Science and Technology ](https://dut.udn.vn/)**
+- 💻 Interested in **Full-Stack Web & Mobile Development**
+- 🎯 Focusing on **System Design, Performance Optimization, SEO & Clean Code**
+- 🌐 Portfolio Website: **[duyaivy.id.vn](https://www.duyaivy.id.vn/)**
+- 💼 LinkedIn: **[Quốc Duy](https://linkedin.com/in/qu%E1%BB%91c-duy-78444b346)**
+- 📫 Email: **[quocduy0322@gmail.com](mailto:quocduy0322@gmail.com)**
 
 ## 🛠️ Main Tech Stack
 
@@ -42,7 +40,7 @@ I'm **Quoc Duy**, a **Full-Stack Developer** and final-year Software Engineering
     srcset="https://raw.githubusercontent.com/duyaivy/duyaivy/output/github-snake.svg"
   />
 
-  <img
+<img
     alt="github contribution snake"
     src="https://raw.githubusercontent.com/duyaivy/duyaivy/output/github-snake.svg"
   />
@@ -50,7 +48,7 @@ I'm **Quoc Duy**, a **Full-Stack Developer** and final-year Software Engineering
 
 <div align="center">
 
-  <img
+<img
     src="https://komarev.com/ghpvc/?username=duyaivy&label=Profile%20Views&color=0e75b6&style=for-the-badge"
     alt="Profile Views"
   />
